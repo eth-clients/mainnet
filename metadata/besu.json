@@ -20,6 +20,7 @@
     "osakaTime": 1764798551,
     "bpo1Time": 1765290071,
     "bpo2Time": 1767747671,
+    "amsterdamTime": 1800974423,
     "ethash": {},
     "depositContractAddress": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
     "withdrawalRequestContractAddress": "0x00000961ef480eb55e80d19ad83579a64c007002",
